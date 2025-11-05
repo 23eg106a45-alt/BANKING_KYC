@@ -46,7 +46,7 @@ if (fs.existsSync(frontDistPath)) {
 
 // DB connect and start
 const PORT = process.env.PORT || 4000;
-const MONGO_URI = process.env.MONGO_URI || "mongodb+srv://sruthi:bilak1234@cluster0.jcbn59m.mongodb.net/kyc?retryWrites=true&w=majority";
+const MONGO_URI = process.env.MONGO_URI || "mongodb+srv://YOUR_USERNAME:YOUR_PASSWORD@cluster0.jcbn59m.mongodb.net/kyc?retryWrites=true&w=majority";
 async function start() {
   try {
     await mongoose.connect(MONGO_URI);
